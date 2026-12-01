@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/sistrac.osorio.ifrs.edu.br.ico",
     "slug": "sistrac",
     "status": "up",
-    "uptime": "63.55%",
+    "uptime": "63.57%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "29.19%",
+    "uptimeYear": "29.56%",
     "time": 1437,
-    "timeDay": 1665,
-    "timeWeek": 1494,
-    "timeMonth": 1578,
+    "timeDay": 1428,
+    "timeWeek": 1498,
+    "timeMonth": 1593,
     "timeYear": 1437,
     "dailyMinutesDown": {
       "2026-08-14": 1240,
@@ -272,7 +272,6 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
       "2026-09-03": 751,
       "2026-09-21": 412
     }
