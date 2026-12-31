@@ -4,16 +4,16 @@
     "url": "https://sistrac.osorio.ifrs.edu.br",
     "icon": "https://icons.duckduckgo.com/ip3/sistrac.osorio.ifrs.edu.br.ico",
     "slug": "sistrac",
-    "status": "down",
+    "status": "up",
     "uptime": "63.78%",
-    "uptimeDay": "81.43%",
+    "uptimeDay": "77.34%",
     "uptimeWeek": "11.63%",
-    "uptimeMonth": "79.62%",
+    "uptimeMonth": "78.87%",
     "uptimeYear": "36.12%",
     "time": 1429,
-    "timeDay": 1520,
-    "timeWeek": 1520,
-    "timeMonth": 1395,
+    "timeDay": 1462,
+    "timeWeek": 1493,
+    "timeMonth": 1397,
     "timeYear": 1429,
     "dailyMinutesDown": {
       "2026-08-14": 1240,
@@ -250,7 +250,8 @@
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
-      "2026-12-24": 429
+      "2026-12-24": 429,
+      "2026-12-31": 326
     }
   }
 ]
