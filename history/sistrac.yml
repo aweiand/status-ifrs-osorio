@@ -1,7 +1,7 @@
 url: https://sistrac.osorio.ifrs.edu.br
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-31T17:11:56.211Z
+status: up
+code: 200
+responseTime: 1440
+lastUpdated: 2026-12-31T22:38:10.476Z
 startTime: 2020-11-23T15:58:09.000Z
 generator: Upptime <https://github.com/upptime/upptime>
